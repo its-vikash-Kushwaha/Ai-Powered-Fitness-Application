@@ -1,0 +1,21 @@
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# VS Code
+.vscode/
+
+# Build and Temp Directories
+**/target/
+**/build/
+**/bin/
+
+# OS Files
+Thumbs.db
+.DS_Store
+
+# Log files
+*.log
